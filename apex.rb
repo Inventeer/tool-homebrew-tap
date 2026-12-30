@@ -5,21 +5,21 @@
 class Apex < Formula
   desc "AI-powered software delivery agent"
   homepage "https://github.com/Inventeer/inventeer-core/tree/main/services/apex"
-  version "0.40.1"
+  version "0.41.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Inventeer/apex-releases/releases/download/v0.40.1/apex_0.40.1_darwin_amd64.tar.gz"
-      sha256 "3f9c245e95b0f3b83f8d2a7384e8de3d098f85271779ab6510f1ffa1c91e164f"
+      url "https://github.com/Inventeer/apex-releases/releases/download/v0.41.0/apex_0.41.0_darwin_amd64.tar.gz"
+      sha256 "1738c3cc595bca38bf3c6ef7becf9ca8ec5965fa474453f73ad2162743eb9d9f"
 
       define_method(:install) do
         bin.install "apex"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Inventeer/apex-releases/releases/download/v0.40.1/apex_0.40.1_darwin_arm64.tar.gz"
-      sha256 "5c02253f0b5c653d3205c75e489a222bcebe8ed045688917e86440031fcf491d"
+      url "https://github.com/Inventeer/apex-releases/releases/download/v0.41.0/apex_0.41.0_darwin_arm64.tar.gz"
+      sha256 "1d455c21262174f25c134850be72da622ba62ab14990b2f991d33876bb96267a"
 
       define_method(:install) do
         bin.install "apex"
@@ -29,15 +29,15 @@ class Apex < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Inventeer/apex-releases/releases/download/v0.40.1/apex_0.40.1_linux_amd64.tar.gz"
-      sha256 "a8a6a742cbd9539230b9f28e6cf18b62e613be34d27f751f919665e7e55693a8"
+      url "https://github.com/Inventeer/apex-releases/releases/download/v0.41.0/apex_0.41.0_linux_amd64.tar.gz"
+      sha256 "a5e26950c47bdf7aae5b5f517a666cfbbe100bee7105229ba3624952d8aa1a06"
       define_method(:install) do
         bin.install "apex"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Inventeer/apex-releases/releases/download/v0.40.1/apex_0.40.1_linux_arm64.tar.gz"
-      sha256 "80ec8a3219688d1144338f4713adc319ffbe136fd96d3a8cfde6bb14fcaaef9f"
+      url "https://github.com/Inventeer/apex-releases/releases/download/v0.41.0/apex_0.41.0_linux_arm64.tar.gz"
+      sha256 "053fba776a0e1eee89214f6a2b8ad6de4b3ac53bede5aeb4add93c65cc4dc27b"
       define_method(:install) do
         bin.install "apex"
       end
